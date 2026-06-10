@@ -1,6 +1,6 @@
 # agentflow-plugin
 
-A complete Claude Code agentic setup for [AgentFlow](https://github.com/YOUR_USERNAME/agentflow) — a personal AI task orchestrator.
+A complete Claude Code agentic setup for [AgentFlow](https://github.com/Hamzakhann/agentflow) — a personal AI task orchestrator.
 
 ## What This Installs
 
@@ -21,7 +21,7 @@ A complete Claude Code agentic setup for [AgentFlow](https://github.com/YOUR_USE
 
 ```bash
 # 1. Clone this plugin
-git clone https://github.com/YOUR_USERNAME/agentflow-plugin
+git clone https://github.com/Hamzakhann/agentflow-plugin
 cd agentflow-plugin
 
 # 2. Run the installer, pointing at your project
